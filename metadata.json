@@ -1,0 +1,9 @@
+{
+  "uuid": "workspace-away@lm3labs.com",
+  "name": "Workspace away",
+  "description": "Track time away from one positional workspace and receive one reminder per absence.",
+  "shell-version": ["48", "51"],
+  "version": 4,
+  "settings-schema": "org.gnome.shell.extensions.workspace-away",
+  "url": "https://github.com/LuisMunozVillarreal/workspace-away"
+}

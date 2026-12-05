@@ -1,0 +1,9 @@
+{
+  "name": "gnome-workspace-away",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-concurrency=2 tests/*.test.js"
+  },
+  "engines": { "node": ">=18" }
+}
