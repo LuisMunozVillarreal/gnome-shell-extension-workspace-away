@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.workspace-away" path="/org/gnome/shell/extensions/workspace-away/">
+    <key name="monitoring-enabled" type="b">
+      <default>true</default>
+      <summary>Monitor time away from the workspace</summary>
+      <description>The panel play/stop button controls monitoring. Stopping resets the timer and clears notifications without unloading the extension.</description>
+    </key>
+    <key name="workspace-number" type="i">
+      <default>1</default>
+      <range min="1" max="36"/>
+      <summary>Positional workspace number</summary>
+      <description>One-based position, with 1 the leftmost workspace. A missing position suspends tracking.</description>
+    </key>
+    <key name="threshold-minutes" type="i">
+      <default>30</default>
+      <range min="0" max="1440"/>
+      <summary>Minutes away before notification</summary>
+      <description>Added to threshold-seconds. Notify once per absence, excluding system suspend. A zero total uses a one-second minimum.</description>
+    </key>
+    <key name="threshold-seconds" type="i">
+      <default>0</default>
+      <range min="0" max="59"/>
+      <summary>Additional seconds away before notification</summary>
+      <description>Added to threshold-minutes. Set minutes to zero for a subminute reminder. A zero total uses a one-second minimum.</description>
+    </key>
+    <key name="play-sound" type="b">
+      <default>false</default>
+      <summary>Play a themed notification sound</summary>
+      <description>Uses the system message sound, subject to GNOME notification policy.</description>
+    </key>
+  </schema>
+</schemalist>
